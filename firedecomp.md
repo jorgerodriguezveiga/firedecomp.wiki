@@ -1,4 +1,3 @@
-# firedecomp
 
 firedecomp package provide different decomposition methods to solve the wildfire containment problem.
 
